@@ -12,3 +12,4 @@ Każda metoda ma także osobny katalog na własną implementacje i zawiera pliki
 
 * **Plugin.rb** – w nim znajduje się cała logika dotycząca tworzenia wynikowego zbioru danych. Główną funkcją jest handler – korzystając z funkcji pomocniczych przelicza dane z bazy dla zadanych parametrów. Zwracany jest gotowy skrypt w JavaScript’cie z załączonymi danymi dla funkcji rysującej.
 
+(in Polish) TODO: Translate
